@@ -1,12 +1,14 @@
 {
-  "lastUpdated": "2026-06-06T20:30:00.000Z",
+  "lastUpdated": "2026-12-10T10:50:00.000Z",
   "sites": [
     {
       "name": "Zod",
       "url": "https://zod.dev",
       "hasLlmstxt": true,
       "isValid": false,
-      "validationErrors": ["Missing \"## Quick Links\" section"],
+      "validationErrors": [
+        "Missing \"## Quick Links\" section"
+      ],
       "hasLlmstxtFull": false,
       "llmsTxtUrl": "https://zod.dev/llms.txt",
       "category": "Library",
@@ -37,7 +39,9 @@
       "description": "AI research and education company",
       "addedAt": "2024-01-15",
       "verifiedAt": "2026-06-06",
-      "validationErrors": ["Missing \"## Quick Links\" section"]
+      "validationErrors": [
+        "Missing \"## Quick Links\" section"
+      ]
     },
     {
       "name": "nbdev",
@@ -66,7 +70,9 @@
       "description": "JavaScript UI library",
       "addedAt": "2026-06-06",
       "verifiedAt": "2026-06-06",
-      "validationErrors": ["Missing \"## Quick Links\" section"]
+      "validationErrors": [
+        "Missing \"## Quick Links\" section"
+      ]
     },
     {
       "name": "Vue.js",
@@ -95,7 +101,9 @@
       "description": "React framework for production",
       "addedAt": "2026-06-06",
       "verifiedAt": "2026-06-06",
-      "validationErrors": ["Missing \"## Quick Links\" section"]
+      "validationErrors": [
+        "Missing \"## Quick Links\" section"
+      ]
     },
     {
       "name": "Tailwind CSS",
@@ -132,7 +140,9 @@
       "description": "NoSQL database documentation",
       "addedAt": "2026-06-06",
       "verifiedAt": "2026-06-06",
-      "validationErrors": ["Missing \"## Quick Links\" section"]
+      "validationErrors": [
+        "Missing \"## Quick Links\" section"
+      ]
     },
     {
       "name": "Docker",
@@ -145,7 +155,9 @@
       "description": "Container platform documentation",
       "addedAt": "2026-06-06",
       "verifiedAt": "2026-06-06",
-      "validationErrors": ["Missing \"## Quick Links\" section"]
+      "validationErrors": [
+        "Missing \"## Quick Links\" section"
+      ]
     },
     {
       "name": "GitHub",
@@ -158,7 +170,9 @@
       "description": "GitHub documentation",
       "addedAt": "2026-06-06",
       "verifiedAt": "2026-06-06",
-      "validationErrors": ["Missing \"## Quick Links\" section"]
+      "validationErrors": [
+        "Missing \"## Quick Links\" section"
+      ]
     },
     {
       "name": "FastAPI",
@@ -183,7 +197,54 @@
       "description": "Cybernetically enhanced web apps",
       "addedAt": "2026-06-06",
       "verifiedAt": "2026-06-06",
-      "validationErrors": ["Missing \"## Quick Links\" section"]
+      "validationErrors": [
+        "Missing \"## Quick Links\" section"
+      ]
+    },
+    {
+      "name": "Rixl",
+      "url": "https://rixl.com",
+      "hasLlmstxt": true,
+      "isValid": false,
+      "hasLlmstxtFull": true,
+      "llmsTxtUrl": "https://rixl.com/llms.txt",
+      "category": "SaaS",
+      "description": "Unified media & cloud infrastructure for video, image, and feed APIs",
+      "addedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "validationErrors": [
+        "Missing \"## Quick Links\" section"
+      ]
+    },
+    {
+      "name": "Rixl Developer Docs",
+      "url": "https://developers.rixl.com",
+      "hasLlmstxt": true,
+      "isValid": false,
+      "hasLlmstxtFull": true,
+      "llmsTxtUrl": "https://developers.rixl.com/llms.txt",
+      "category": "Documentation",
+      "description": "REST API reference, OpenAPI spec, MCP, and multi-language SDKs for Rixl media APIs",
+      "addedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "validationErrors": [
+        "Missing \"## Quick Links\" section"
+      ]
+    },
+    {
+      "name": "Rixl UI",
+      "url": "https://ui.rixl.com",
+      "hasLlmstxt": true,
+      "isValid": false,
+      "hasLlmstxtFull": false,
+      "llmsTxtUrl": "https://ui.rixl.com/llms.txt",
+      "category": "Library",
+      "description": "Rixl UI React components, design tokens, and Tailwind 4 preset (@rixl/ui)",
+      "addedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "validationErrors": [
+        "Missing \"## Quick Links\" section"
+      ]
     }
   ],
   "categories": [
