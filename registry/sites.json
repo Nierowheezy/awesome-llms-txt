@@ -184,6 +184,19 @@
       "addedAt": "2026-06-06",
       "verifiedAt": "2026-06-06",
       "validationErrors": ["Missing \"## Quick Links\" section"]
+    },
+    {
+      "name": "FreshRemoteRoles",
+      "url": "https://freshremoteroles.com",
+      "hasLlmstxt": true,
+      "isValid": false,
+      "validationErrors": ["Missing \"## Quick Links\" section"],
+      "hasLlmstxtFull": false,
+      "llmsTxtUrl": "https://freshremoteroles.com/llms.txt",
+      "category": "Tool",
+      "description": "Jobs checked for fully remote work, directly from company career pages",
+      "addedAt": "2026-12-30",
+      "verifiedAt": "2026-12-30"
     }
   ],
   "categories": [
